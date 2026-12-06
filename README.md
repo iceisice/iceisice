@@ -1,6 +1,5 @@
 ![header](https://capsule-render.vercel.app/api?type=wave&color=auto&=text=Seungbeom%20Kim&fontSize=40)
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=iceisice&show_icons=true&theme=radical)
 
 ## ⚡ **Skills**
 ### 🔤 **Languages**
